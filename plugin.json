@@ -1,0 +1,13 @@
+{
+  "name": "console-claude-skills",
+  "version": "1.0.0",
+  "description": "Claude Code skills for OpenShift Console development team",
+  "author": "Jon Jackson",
+  "skills": [
+    {
+      "name": "scrum",
+      "path": "skills/scrum/SKILL.md",
+      "description": "Post enriched daily scrum updates to Slack with GitHub/Jira integration"
+    }
+  ]
+}
